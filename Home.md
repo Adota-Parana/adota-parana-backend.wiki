@@ -9,5 +9,5 @@ Saiba mais:
 3. [Diagrama de Atividades](https://github.com/iguemanuel/AdotaParana/wiki/3.-Diagrama-de-Atividades)
 4. [Modelo do Banco de Dados](https://github.com/iguemanuel/AdotaParana/wiki/4.-Modelo-do-Banco-de-Dados)
 5. [Autenticação](https://github.com/iguemanuel/adota-parana/wiki/5.-Autentica%C3%A7%C3%A3o)
-6. [CRUD]()
+6. [CRUD](https://github.com/Adota-Parana/adota-parana-backend/wiki/6.-CRUD)
 
