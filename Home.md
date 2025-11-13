@@ -10,4 +10,5 @@ Saiba mais:
 4. [Modelo do Banco de Dados](https://github.com/iguemanuel/AdotaParana/wiki/4.-Modelo-do-Banco-de-Dados)
 5. [Autenticação](https://github.com/iguemanuel/adota-parana/wiki/5.-Autentica%C3%A7%C3%A3o)
 6. [CRUD](https://github.com/Adota-Parana/adota-parana-backend/wiki/6.-CRUD)
+7. [Galeria de Arquivos](https://github.com/Adota-Parana/adota-parana-backend/wiki/7.-Galeria-de-Arquivos)
 
